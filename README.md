@@ -9,7 +9,7 @@
 
 # wms
 
-wms
+wmss
 
 <!-- /!\ do not modify below this line -->
 
